@@ -1,25 +1,16 @@
+# Sigma Replacements
+
 <table>
 <thead>
-<tr><th colspan=5>SigmaReplacements</th></tr>
+<tr><th colspan=5>Download Table</th></tr>
 </thead>
 <tbody align="center">
 <tr>
-<th width="12%">Descriptions</th>
-</tr>
-<tr>
 <th width="12%">Heads</th>
-</tr>
-<tr>
-<th width="12%">MenuButtons</th>
-</tr>
-<tr>
-<th width="12%">MenuScenes</th>
-</tr>
-<tr>
-<th width="12%">Navigation</th>
-</tr>
-<tr>
-<th width="12%">SkyBox</th>
+<td><b><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/H_v0.3.0">v0.3.0</a><br></b></td>
+<td><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/H_v0.2.4">v0.2.4</a><br></td>
+<td><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/H_v0.2.3">v0.2.3</a><br></td>
+<td><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/H_v0.2.2">v0.2.2</a><br></td>
 </tr>
 <tr>
 <th width="12%">Suits</th>
@@ -27,6 +18,21 @@
 <td><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/S_v0.3.1">v0.3.1</a><br></td>
 <td><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/S_v0.3.0">v0.3.0</a><br></td>
 <td><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/S_v0.2.4">v0.2.4</a><br></td>
+</tr>
+<tr>
+<th width="12%">SkyBox</th>
+</tr>
+<tr>
+<th width="12%">Navigation</th>
+</tr>
+<tr>
+<th width="12%">Descriptions</th>
+</tr>
+<tr>
+<th width="12%">MenuButtons</th>
+</tr>
+<tr>
+<th width="12%">MenuScenes</th>
 </tr>
 <tr>
 <th width="12%">Textures</th>

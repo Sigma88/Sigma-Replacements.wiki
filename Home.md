@@ -2,8 +2,8 @@
 <thead>
 <tr><th colspan=5>SigmaReplacements</th></tr>
 </thead>
-<tbody>
-<tr align="center">
+<tbody align="center">
+<tr>
 <th width="12%">Descriptions</th>
 </tr>
 <tr>

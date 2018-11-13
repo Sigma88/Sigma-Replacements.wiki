@@ -3,7 +3,7 @@
 <table>
 <thead>
 <tr></tr>
-<tr><th colspan=5>Download Table</th></tr>
+<tr><th width="50%" colspan=5>Download Table</th></tr>
 </thead>
 <tbody align="center">
 <tr>

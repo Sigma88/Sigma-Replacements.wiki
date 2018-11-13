@@ -7,11 +7,11 @@
 </thead>
 <tbody align="center">
 <tr>
-<th width="1%">Heads</th>
-<td width="1%"><b><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/H_v0.3.0">v0.3.0</a><br></b></td>
-<td width="1%"><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/H_v0.2.4">v0.2.4</a><br></td>
-<td width="1%"><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/H_v0.2.3">v0.2.3</a><br></td>
-<td width="1%"><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/H_v0.2.2">v0.2.2</a><br></td>
+<th>Heads</th>
+<td><b><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/H_v0.3.0">v0.3.0</a><br></b></td>
+<td><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/H_v0.2.4">v0.2.4</a><br></td>
+<td><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/H_v0.2.3">v0.2.3</a><br></td>
+<td><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/H_v0.2.2">v0.2.2</a><br></td>
 </tr>
 <tr>
 <th>Suits</th>

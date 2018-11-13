@@ -12,7 +12,6 @@
 <td><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/H_v0.2.4">v0.2.4</a><br></td>
 <td><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/H_v0.2.3">v0.2.3</a><br></td>
 <td><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/H_v0.2.2">v0.2.2</a><br></td>
-<td width="1%"></td>
 </tr>
 <tr>
 <th>Suits</th>

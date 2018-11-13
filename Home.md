@@ -35,9 +35,17 @@
 </tr>
 <tr>
 <th width="12%">Descriptions</th>
+<td><b><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/D_v0.2.5">v0.2.5</a><br></b></td>
+<td><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/D_v0.2.4">v0.2.4</a><br></td>
+<td><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/D_v0.2.3">v0.2.3</a><br></td>
+<td><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/D_v0.2.2">v0.2.2</a><br></td>
 </tr>
 <tr>
 <th width="12%">MenuButtons</th>
+<td><b><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/M_v0.1.2">v0.1.2</a><br></b></td>
+<td><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/M_v0.1.1">v0.1.1</a><br></td>
+<td><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/M_v0.1.0">v0.1.0</a><br></td>
+<td></td>
 </tr>
 <tr>
 <th width="12%">MenuScenes</th>

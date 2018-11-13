@@ -1,6 +1,6 @@
 # Sigma Replacements
 
-<table>
+<table width="80%">
 <thead>
 <tr></tr>
 <tr><th colspan=5>Download Table</th></tr>

@@ -5,9 +5,6 @@
 <tbody>
 <tr align="center">
 <th width="12%">Descriptions</th>
-<td><b><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/S_v0.3.2">v0.3.2</a><br></b></td>
-<td><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/S_v0.3.1">v0.3.1</a><br></td>
-<td><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/S_v0.3.0">v0.3.0</a><br></td>
 </tr>
 <tr>
 <th width="12%">Heads</th>
@@ -26,6 +23,10 @@
 </tr>
 <tr>
 <th width="12%">Suits</th>
+<td><b><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/S_v0.3.2">v0.3.2</a><br></b></td>
+<td><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/S_v0.3.1">v0.3.1</a><br></td>
+<td><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/S_v0.3.0">v0.3.0</a><br></td>
+<td><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/S_v0.2.4">v0.2.4</a><br></td>
 </tr>
 <tr>
 <th width="12%">Textures</th>

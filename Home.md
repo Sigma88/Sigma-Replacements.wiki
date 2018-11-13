@@ -28,6 +28,10 @@
 </tr>
 <tr>
 <th width="12%">Navigation</th>
+<td><b><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/N_v0.2.2">v0.2.2</a><br></b></td>
+<td><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/N_v0.2.1">v0.2.1</a><br></td>
+<td><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/N_v0.2.0">v0.2.0</a><br></td>
+<td><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/N_v0.1.3">v0.1.3</a><br></td>
 </tr>
 <tr>
 <th width="12%">Descriptions</th>

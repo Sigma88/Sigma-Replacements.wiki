@@ -8,10 +8,10 @@
 <tbody align="center">
 <tr>
 <th>Heads</th>
-<td><b><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/H_v0.3.0">v0.3.0</a><br></b></td>
+<td><b><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/H_v0.4.0">v0.4.0</a><br></b></td>
+<td><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/H_v0.3.0">v0.3.0</a><br></td>
 <td><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/H_v0.2.4">v0.2.4</a><br></td>
 <td><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/H_v0.2.3">v0.2.3</a><br></td>
-<td><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/H_v0.2.2">v0.2.2</a><br></td>
 </tr>
 <tr>
 <th>Suits</th>
@@ -61,6 +61,10 @@
 <td></td>
 <td></td>
 <td></td>
+</tr>
+<tr>
+<th>EditorView</th>
+<td colspan="4">Coming Soon™</td>
 </tr>
 </tbody>
 </table>

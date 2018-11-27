@@ -65,8 +65,8 @@
 </tr>
 <tr>
 <th>MenuScenes</th>
-<td><b><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/K_v0.1.0">v0.1.0</a><br></b></td>
-<td></td>
+<td><b><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/K_v0.2.0">v0.2.0</a><br></b></td>
+<td><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/K_v0.1.0">v0.1.0</a><br></td>
 <td></td>
 <td></td>
 </tr>

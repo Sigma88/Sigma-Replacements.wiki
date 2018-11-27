@@ -3,9 +3,16 @@
 <table>
 <thead>
 <tr></tr>
-<tr><th  colspan=5>Download Table</th></tr>
+<tr><th  colspan=12>Download Table</th></tr>
 </thead>
 <tbody align="center">
+<tr><td colspan=5></td><td rowspan=11>
+
+[![DonatePounds](https://i.imgur.com/xBBQy19.png)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=65VBNHB39BTKG&item_name=Sigma88&currency_code=GBP)[![DonateEuros](https://i.imgur.com/kKYb2lE.png)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=65VBNHB39BTKG&item_name=Sigma88&currency_code=EUR)[![DonateDollars](https://i.imgur.com/TT1Vymu.png)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=65VBNHB39BTKG&item_name=Sigma88&currency_code=USD)
+
+**If you enjoy my mods,<br>please consider supporting me<br>with a small donation.**
+
+</td></tr><tr></tr>
 <tr>
 <th>Heads</th>
 <td><b><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/H_v0.4.0">v0.4.0</a><br></b></td>
@@ -50,7 +57,8 @@
 </tr>
 <tr>
 <th>MenuButtons</th>
-<td><b><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/M_v0.1.2">v0.1.2</a><br></b></td>
+<td><b><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/M_v0.2.0">v0.2.0</a><br></b></td>
+<td><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/M_v0.1.2">v0.1.2</a><br></td>
 <td><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/M_v0.1.1">v0.1.1</a><br></td>
 <td><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/M_v0.1.0">v0.1.0</a><br></td>
 <td></td>

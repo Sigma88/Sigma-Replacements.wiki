@@ -61,7 +61,6 @@
 <td><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/M_v0.1.2">v0.1.2</a><br></td>
 <td><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/M_v0.1.1">v0.1.1</a><br></td>
 <td><a href="https://github.com/Sigma88/Sigma-Replacements/releases/tag/M_v0.1.0">v0.1.0</a><br></td>
-<td></td>
 </tr>
 <tr>
 <th>MenuScenes</th>

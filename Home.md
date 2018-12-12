@@ -69,9 +69,5 @@
 <td></td>
 <td></td>
 </tr>
-<tr>
-<th>EditorView</th>
-<td colspan="4">Coming Soon™</td>
-</tr>
 </tbody>
 </table>
